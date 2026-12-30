@@ -362,7 +362,7 @@ h1 {
       .select("*", { count: "exact" })
       .order("created_at", { ascending: false })
       .range(from, to);
-	  query = query.eq("categoryId", "3");
+	  query = query.eq("categoryId", "5");
 
     // 검색어가 있으면 title/description/material/usage/types 중 하나라도 일치(ILIKE)
     if (q && q.trim() !== "") {
